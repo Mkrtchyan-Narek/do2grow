@@ -1,0 +1,121 @@
+# Do2Grow
+
+## Problem
+
+Young people aged 15–30 face a structural barrier to entering the workforce and engaging meaningfully in society. Employers increasingly require prior work experience, yet many young people lack access to opportunities that would allow them to build such experience. This creates a paradox in which capable and motivated individuals are excluded not because of insufficient skills or effort, but because they lack formally recognized experience.
+
+At the same time, many young people are willing to contribute to their communities through volunteering, peer support, content creation, learning facilitation, environmental action, and participation in social initiatives. However, these contributions are often informal, inconsistently documented, and rarely verified in a way that makes them valuable for future education or employment. As a result, social contribution remains undervalued, and young people struggle to see a clear connection between helping society and advancing their own personal or professional goals.
+
+This lack of recognition directly affects motivation. Interviews and surveys conducted by our team indicate that young people often disengage from social contribution due to limited resources, unclear outcomes, and the absence of tangible recognition or long-term benefit. Meanwhile, early-stage startups and social initiatives struggle to find motivated contributors for short-term, task-based work due to limited budgets and lack of access to emerging talent.
+
+Existing solutions address these challenges separately. Employment platforms focus on formal jobs and exclude inexperienced youth. Volunteering platforms emphasize participation but fail to translate impact into credible reputation or recognized experience. Startups lack structured ways to collaborate with young contributors in a mutually beneficial and ethical manner. This fragmented system leaves talent underutilized, social impact underrecognized, and innovation constrained.
+
+## Customers and Beneficiaries
+
+The primary beneficiaries of Do2Grow are young people aged 15–30, including high school students, university students, and early-career individuals who lack formal work experience but are motivated to contribute meaningfully to society. These individuals often face financial constraints, limited access to professional networks, and low motivation due to the absence of verified recognition for their efforts.
+
+Secondary beneficiaries include nonprofit organizations, community initiatives, and early-stage startups. Nonprofits benefit from increased participation and standardized contribution verification. Early-stage startups benefit by gaining access to motivated young contributors for clearly defined, short-term, task-based projects such as research, content creation, testing, outreach, or technical support. These collaborations allow startups to progress while providing contributors with verified experience and reputation growth—without replacing full-time employment or exploiting labor.
+
+Partner businesses, educational platforms, and environmental service providers also benefit by offering discounts, courses, or services in exchange for measurable social engagement, strengthening their brand while supporting youth development.
+
+## Solution: Do2Grow Token-Based Reputation System
+
+Do2Grow is a digital platform that incentivizes, verifies, and recognizes contribution by converting meaningful engagement into **tokens** that represent verified reputation and impact. Users earn tokens by completing a wide range of contribution types, not limited to work-like tasks.
+
+### Contribution Types
+
+1. **Skill-Based and Work-Simulated Tasks**
+   Short-term, clearly scoped tasks posted by nonprofits, educational institutions, and early-stage startups. These tasks are educational and skill-relevant rather than repetitive or exploitative.
+
+Examples:
+
+* Research assistance and data analysis
+* Content writing, translation, or design tasks
+* Early product testing and feedback
+* Community outreach and survey collection
+* Technical support, documentation, or QA tasks
+
+2. **Social Contribution and Community Impact**
+   Users can earn tokens for verified social impact beyond digital tasks.
+
+Examples:
+
+* Volunteering hours verified by partner organizations
+* Organizing or teaching a free-to-join learning course or workshop
+* Peer tutoring or mentorship programs
+* Participation in community initiatives or social campaigns
+
+3. **Environmental Contribution (Partner-Verified)**
+   Do2Grow cooperates with established recycling and environmental service companies. These partners provide verification data that allows users to earn tokens for measurable environmental action.
+
+Examples:
+
+* Recycling paper, plastic, or other materials through partner programs
+* Participation in cleanup or sustainability initiatives
+* Verified environmental volunteering hours
+
+4. **Artificial and Simulated Tasks**
+   To ensure accessibility and scalability, the platform also offers artificial or simulated tasks designed to build real skills in a controlled environment.
+
+Examples:
+
+* AI-reviewed case challenges (business, social, or technical)
+* Simulated project briefs with deliverable evaluation
+* Learning-by-doing challenges tied to specific skills
+
+These tasks allow users with limited access to organizations to still build reputation and demonstrate competence.
+
+### Verification and Evaluation
+
+Each contribution is assessed using an AI-assisted verification system based on predefined and transparent criteria, including:
+
+* Time invested
+* Task or contribution complexity
+* Documented proof of completion
+* Feedback from organizations, beneficiaries, or partners
+
+Human oversight and standardized evaluation guidelines ensure fairness, accountability, and resistance to manipulation.
+
+Accumulated tokens form a public, verifiable contribution profile reflecting a user’s reliability, skills, and impact. Tokens can be exchanged for practical benefits such as discounts on educational courses, digital tools, professional development programs, or partner services.
+
+## Product Experience and Platform Flow
+
+Do2Grow is designed as a complete, user-friendly application rather than a static concept.
+
+* **Get Started Flow**: Clicking “Get Started” leads to a functional **login and signup page**, allowing new users to create an account and returning users to securely log in.
+* **Dashboard**: After authentication, users are taken to a populated dashboard—not a blank page—showing available tasks, contribution opportunities, token balance, progress, and recommended actions.
+* **Contribution Tracking**: Users can submit proof, log hours, and track verification status directly from the dashboard.
+* **Transparency and Feedback**: Clear explanations are provided for how tokens are earned, verified, and redeemed, reducing confusion and increasing trust.
+
+This structure ensures that users immediately understand how to participate and see value from their actions.
+
+## Unique Value Proposition
+
+Do2Grow differentiates itself by integrating AI-assisted verification, opportunity creation, and incentive alignment into a single platform.
+
+Traditional volunteering platforms record participation but fail to produce standardized, credible reputation signals. Certificates and service-hour records are often subjective and rarely trusted by employers. Employment platforms prioritize formal experience and systematically exclude those without prior access.
+
+Do2Grow uniquely bridges this gap by transforming real-world and simulated contribution into verified, skill-linked tokens. Contributions are assessed using transparent criteria such as complexity, time investment, proof, and feedback, enabling scalable and consistent reputation building while reducing bias and administrative overhead.
+
+By combining AI-based verification with tangible benefits and reputation-based recognition, Do2Grow turns informal effort into structured, credible experience—while enabling ethical collaboration that builds skills rather than replaces paid employment.
+
+## Business Model and Sustainability
+
+Do2Grow operates using a hybrid revenue model designed for long-term sustainability.
+
+* **Subscriptions** for organizations, startups, and advanced users to post tasks, access AI-assisted verification tools, analytics, and verified reputation reports.
+* **Partnership Commissions** from educational platforms, service providers, and businesses when users exchange tokens for discounts, courses, or services.
+
+Tokens are non-speculative, utility-based units used solely for recognition, access, and incentives, ensuring regulatory safety, transparency, and system stability.
+
+## Team Capability
+
+Our team combines complementary skills in technology, research, and project development. As members of the target demographic, we have firsthand experience with the challenges of limited access to experience, motivation, and recognition. This proximity to the problem enables us to design a solution that is both practical and relevant.
+
+Team members contribute expertise in programming, data analysis, research, and communication, allowing us to develop the platform, validate assumptions, and engage partners.
+
+## Evidence of Progress and Validation
+
+To validate the problem and solution, our team conducted interviews with individuals aged 15, 24, and 30. All interviewees expressed willingness to contribute socially or professionally but cited lack of recognition, limited access, and unclear outcomes as key barriers. Survey results further supported these findings, indicating that verified reputation and tangible benefits significantly increase engagement.
+
+These early validation efforts demonstrate demand for the solution and alignment between contributors and organizations. Next steps include piloting partner-verified recycling and volunteering programs, onboarding initial startups and nonprofits, and refining the AI-assisted token verification system.
